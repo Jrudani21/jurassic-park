@@ -1,5 +1,5 @@
 window.FLEET_DATA = {
- "generated_at": "2026-12-01T11:42:31",
+ "generated_at": "2026-12-02T09:44:55",
  "fleets": [
   {
    "id": "ops",
@@ -869,32 +869,6 @@ window.FLEET_DATA = {
   }
  },
  "cost": [
-  {
-   "ts": "2026-11-13T05:40:18.525937+00:00",
-   "tier": "dots-3-note-",
-   "model": "dots-studio/dots-3-note-preview:free",
-   "prompt_tokens": 77780,
-   "completion_tokens": 14613,
-   "cache_hit_tokens": 74240,
-   "peak": false,
-   "est_cost_usd": 0.0,
-   "cost_status": "untrusted:unknown",
-   "caller": "",
-   "api_call_count": 9
-  },
-  {
-   "ts": "2026-11-13T05:40:31.965207+00:00",
-   "tier": "ministral-8b",
-   "model": "ministral-8b-latest",
-   "prompt_tokens": 281,
-   "completion_tokens": 15,
-   "cache_hit_tokens": 0,
-   "peak": false,
-   "est_cost_usd": 0.0,
-   "cost_status": "unlabeled",
-   "caller": "title_generation",
-   "api_call_count": 1
-  },
   {
    "ts": "2026-11-13T05:40:33.033953+00:00",
    "tier": "ministral-8b",
@@ -7368,6 +7342,32 @@ window.FLEET_DATA = {
    "cost_status": "untrusted:unknown",
    "caller": "",
    "api_call_count": 41
+  },
+  {
+   "ts": "2026-12-01T18:17:42.256442+00:00",
+   "tier": "ministral-8b",
+   "model": "ministral-8b-latest",
+   "prompt_tokens": 109,
+   "completion_tokens": 22,
+   "cache_hit_tokens": 209,
+   "peak": false,
+   "est_cost_usd": 0.0,
+   "cost_status": "unlabeled",
+   "caller": "title_generation",
+   "api_call_count": 1
+  },
+  {
+   "ts": "2026-12-01T19:34:08.576375+00:00",
+   "tier": "nemotron",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "prompt_tokens": 10575,
+   "completion_tokens": 134,
+   "cache_hit_tokens": 4384,
+   "peak": false,
+   "est_cost_usd": 0.0,
+   "cost_status": "untrusted:unknown",
+   "caller": "",
+   "api_call_count": 2
   }
  ],
  "guardrail_events": [],
